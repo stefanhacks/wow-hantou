@@ -57,7 +57,7 @@ If `node_modules` is missing, install with `npm ci`. Run `npm run check` (`typec
 
 ## Netlify
 
-- Site: `zus-hantou` (renamed from `mini-three`; the GitHub repo keeps its name). Config lives in `netlify.toml` (build `npm run build`, publish `dist`, Node 22).
+- Site: `zus-hantou` (renamed from `mini-three`; the GitHub repo is `stefanhacks/wow-hantou`, also renamed from `mini-three`). Config lives in `netlify.toml` (build `npm run build`, publish `dist`, Node 22).
 - Deploys go through PRs: branch deploys are not enabled, so only PRs get a preview. There is no `https://<branch>--zus-hantou.netlify.app` link.
 - PR preview: `https://deploy-preview-<pr-number>--zus-hantou.netlify.app`
 - Production (builds from `main`): `https://zus-hantou.netlify.app`
@@ -66,7 +66,7 @@ If `node_modules` is missing, install with `npm ci`. Run `npm run check` (`typec
   ```md
   Auto Delete Branches: https://deploy-preview-3--zus-hantou.netlify.app
 
-  PR: https://github.com/stefanhacks/mini-three/pull/3
+  PR: https://github.com/stefanhacks/wow-hantou/pull/3
 
   ---
   ```
